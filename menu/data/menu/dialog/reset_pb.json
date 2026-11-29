@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:confirmation",
+  "title": "Reset PB?",
+  "after_action": "none",
+  "pause": false,
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "Your personal best time and rank advancements will be cleared. This cannot be undone."
+  },
+  "yes": {
+    "label": {
+      "text": "Reset",
+      "color": "red",
+      "bold": true
+    },
+    "action": {
+      "type": "run_command",
+      "command": "trigger menu set 3"
+    }
+  },
+  "no": {
+    "label": "Cancel",
+    "action": {
+      "type": "run_command",
+      "command": "trigger menu set 10"
+    }
+  }
+}

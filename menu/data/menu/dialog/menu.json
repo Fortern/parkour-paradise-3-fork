@@ -1,0 +1,86 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Parkour Paradise 3",
+    "bold": true
+  },
+  "external_title": {
+    "text": "★ Map Menu",
+    "color": "gold"
+  },
+  "pause": false,
+  "after_action": "none",
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": "Thanks for playing! Need a hand or want to show off your time?"
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Made by Hielke",
+        "color": "gray",
+        "italic": true
+      }
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "🏃 Training Mode",
+        "color": "aqua"
+      },
+      "tooltip": "Toggle training mode: practice with savestates, flight and a timer.",
+      "action": {
+        "type": "run_command",
+        "command": "trigger menu set 2"
+      }
+    },
+    {
+      "label": {
+        "text": "🌀 Teleport",
+        "color": "yellow"
+      },
+      "tooltip": "Teleport to the start or back to spawn.",
+      "action": {
+        "type": "run_command",
+        "command": "trigger menu set 8"
+      }
+    },
+    {
+      "label": {
+        "text": "🏆 Times & Ranks",
+        "color": "gold"
+      },
+      "tooltip": "Your personal best and the time needed for each rank.",
+      "action": {
+        "type": "run_command",
+        "command": "trigger menu set 10"
+      }
+    },
+    {
+      "label": {
+        "text": "💬 Discord",
+        "color": "light_purple"
+      },
+      "tooltip": "Join the Hielke Maps Discord.",
+      "action": {
+        "type": "open_url",
+        "url": "https://discord.gg/6RzKxbH"
+      }
+    },
+    {
+      "label": {
+        "text": "🌐 Website",
+        "color": "green"
+      },
+      "tooltip": "hielkemaps.com/maps/parkour-paradise-3",
+      "action": {
+        "type": "open_url",
+        "url": "https://hielkemaps.com/maps/parkour-paradise-3"
+      }
+    }
+  ],
+  "columns": 2,
+  "button_width": 150
+}

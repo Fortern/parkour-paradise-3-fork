@@ -5,4 +5,4 @@ execute as @a if data entity @s RootVehicle.Entity.EatingHaystack run scoreboard
 
 execute as @a[scores={on_horse=1}] run function main:horse/on_horse
 
-execute as @e[type=horse] unless data entity @s SaddleItem run function main:horse/replace_saddle
+execute as @e[type=horse] unless data entity @s equipment.saddle run function main:horse/replace_saddle
